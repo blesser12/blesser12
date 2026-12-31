@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Blesser Vibinson V
 
-<!--
-**blesser12/blesser12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BCA candidate from Kanyakumari, Tamil Nadu (final result awaited), interested in IT roles and delivery hub operations.
 
-Here are some ideas to get you started:
+**[View my portfolio](https://blesser12.github.io/Digital-portfolio/)** · [LinkedIn](https://www.linkedin.com/in/blesser-vibinson-v-a8397835a) · blesser006@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience
+
+- **Assistant Under Training, Delivery Hub, Zepto** (Jan 2026 to May 2026)
+- **Artificial Intelligence Intern, UptoSkills** (May 2025 to Sep 2025)
+
+## Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [Emotion detection](https://github.com/blesser12/Blesser-ML-with-Ai-emotion) | Predicts the emotion in a line of text | Python, scikit-learn, TF-IDF, Logistic Regression |
+| [Attendance management API](https://github.com/blesser12/Attendance-management) | Backend for admin, manager and employee attendance | Node.js, Express, MongoDB, JWT |
+| [Task manager](https://github.com/blesser12/Assignment-2-todolist) | Simple to-do list in the browser | HTML, CSS, JavaScript |
+
+## Skills
+
+Python · JavaScript · C++ · HTML · CSS · Node.js basics · MongoDB basics · Git · MS Excel
+
+## Learning
+
+15 Infosys Springboard courses in Python, data science, AI and cyber security.
